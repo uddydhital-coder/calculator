@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> calculator</title>
+</head>
+<body>
+    <input id="result">
+
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+
+<button onclick="compute()">=</button>
+<button onclick="clearBox()">Clear</button>
+
+<script>
+function calc(op) {
+  document.getElementById('result').value += op;
+}
+
+function compute() {
+  const box = document.getElementById('result');
+  box.value = eval(box.value);
+}
+function clearBox() {
+  document.getElementById('result').value = '';
+}
+</script>
+</body>
+</html>
